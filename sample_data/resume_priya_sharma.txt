@@ -1,0 +1,26 @@
+Priya Sharma
+priya.sharma@email.com | +91 98765 43210 | Bengaluru, India
+
+Summary
+Backend engineer with 4 years of experience building scalable REST APIs
+and data platforms.
+
+Skills
+Python, FastAPI, Django, PostgreSQL, Redis, Docker, Kubernetes, AWS,
+Git, CI/CD, microservices, machine learning, pandas, SQL
+
+Experience
+Backend Engineer — Fintra Labs, Bengaluru (2022 - present)
+- Built and maintained FastAPI microservices handling 2M+ requests/day
+- Migrated core services to PostgreSQL and introduced Redis caching,
+  cutting p95 latency by 40%
+- Containerized services with Docker and deployed to AWS EKS (Kubernetes)
+- Set up GitHub Actions CI/CD pipelines for automated testing and deploys
+
+Software Engineer — Quanta Systems (2020 - 2022)
+- Developed internal tools in Python and Django
+- Collaborated with a React frontend team to ship a customer dashboard
+- Practiced Agile/Scrum with two-week sprint cycles
+
+Education
+B.Tech in Computer Science, Indian Institute of Information Technology (2016 - 2020)

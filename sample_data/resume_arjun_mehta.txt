@@ -1,0 +1,22 @@
+Arjun Mehta
+arjun.mehta@email.com | +91 90000 11122
+
+Summary
+Frontend-leaning full-stack developer, 2 years of experience, exploring
+backend and cloud technologies.
+
+Skills
+JavaScript, TypeScript, React, Node.js, Express, MongoDB, HTML, CSS,
+Git, basic Python
+
+Experience
+Full-Stack Developer — Nimbus Web (2023 - present)
+- Built React dashboards and Express.js REST APIs
+- Used MongoDB for storing user data
+- Some exposure to Docker for local development
+
+Junior Developer — StartUp Hub (2022 - 2023)
+- Built landing pages and internal tools using JavaScript and Node.js
+
+Education
+B.Sc in Information Technology, Delhi University (2018 - 2022)

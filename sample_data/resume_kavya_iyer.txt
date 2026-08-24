@@ -1,0 +1,16 @@
+Kavya Iyer
+kavya.iyer@email.com | +91 99887 76655
+
+Summary
+Recent graduate interested in data analysis and business intelligence.
+
+Skills
+Excel, SQL, Tableau, basic Python, communication, problem solving
+
+Experience
+Data Analyst Intern — RetailCo (2024 - present)
+- Built dashboards in Tableau for sales reporting
+- Wrote SQL queries to extract data from MySQL
+
+Education
+B.Com with a minor in Business Analytics, Mumbai University (2021 - 2024)

@@ -1,0 +1,22 @@
+Backend Engineer — Python / FastAPI
+
+We are looking for a Backend Engineer to join our platform team.
+
+Responsibilities:
+- Design and build REST APIs using Python (FastAPI or Django)
+- Work with PostgreSQL and Redis for data storage and caching
+- Deploy services to AWS using Docker and Kubernetes
+- Collaborate with the frontend team building React dashboards
+- Write clean, tested code and participate in code review
+
+Requirements:
+- 3+ years of experience in backend development
+- Strong proficiency in Python and SQL
+- Experience with FastAPI, Django, or Flask
+- Familiarity with Docker, AWS, and CI/CD pipelines
+- Experience with PostgreSQL, Redis or similar databases
+- Bonus: exposure to machine learning or LLM-based features
+
+Nice to have:
+- Experience with microservices architecture
+- Familiarity with Agile/Scrum workflows
